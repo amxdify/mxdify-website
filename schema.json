@@ -1,0 +1,189 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mxdify.com/#org",
+      "name": "Mxdify",
+      "url": "https://mxdify.com",
+      "email": "hello@mxdify.com",
+      "description": "Mxdify builds growth systems for SaaS companies, PE-backed platforms, professional services firms, and multi-location businesses. Specializing in instrumentation, experimentation-led growth, unit economics optimization, and automation.",
+      "foundingDate": "2024",
+      "areaServed": "US",
+      "serviceType": [
+        "Growth Consulting",
+        "Marketing Analytics",
+        "Conversion Rate Optimization",
+        "Business Process Automation",
+        "Unit Economics Optimization",
+        "Experimentation-Led Growth",
+        "Marketing Instrumentation",
+        "Fractional CMO"
+      ],
+      "knowsAbout": [
+        "Growth Systems",
+        "A/B Testing",
+        "Statistical Experimentation",
+        "Marketing Attribution",
+        "Unit Economics",
+        "CAC Optimization",
+        "LTV Optimization",
+        "Marketing Automation",
+        "AI Workflow Automation",
+        "SaaS Growth",
+        "Conversion Rate Optimization",
+        "Customer Acquisition Cost",
+        "Contribution Margin Optimization",
+        "COGS Reduction",
+        "Funnel Instrumentation"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Mxdify Growth Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Growth Foundations Build",
+              "url": "https://mxdify.com/growth-foundations-build/",
+              "description": "Install analytics and measurement infrastructure — event tracking, attribution models, and dashboards so every growth decision is grounded in reliable signal."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Instrumentation & Measurement",
+              "url": "https://mxdify.com/instrumentation-measurement/",
+              "description": "Turn marketing and sales activity into insight by instrumenting critical moments across the customer journey: acquisition, activation, conversion, retention, and revenue."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Experimentation-Led Growth",
+              "url": "https://mxdify.com/experimentation-led-growth-2/",
+              "description": "Replace opinions with evidence through structured A/B testing systems with statistical rigor. Hypotheses prioritized by economic impact, experiments designed for proper power and guardrails."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Unit Economics Optimization",
+              "url": "https://mxdify.com/unit-economics-optimization/",
+              "description": "Measure, model, and improve CAC, LTV, payback period, COGS, and contribution margin so growth scales profitably."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Operational Leverage & Automation",
+              "url": "https://mxdify.com/operational-leverage-automation/",
+              "description": "Deploy AI agents and workflow automation to reduce manual effort by 70–80%, lower COGS, and scale revenue operations without headcount growth."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mxdify.com/#site",
+      "url": "https://mxdify.com",
+      "name": "Mxdify",
+      "description": "Growth systems company specializing in instrumentation, experimentation, and automation.",
+      "publisher": { "@id": "https://mxdify.com/#org" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://mxdify.com/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mxdify.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Mxdify do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mxdify builds predictable, profitable growth systems by connecting instrumentation, experimentation, and automation into a closed loop. We instrument your data, run statistically rigorous experiments, and automate operations so growth becomes scalable and measurable — not dependent on guesswork."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Mxdify 7-Step Growth System?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Mxdify Growth System is a repeatable 7-step framework: (1) Signal Capture & Instrumentation, (2) Diagnosis & Opportunity Sizing, (3) Hypothesis Formation, (4) Experiment Design, (5) Test, Learn, Iterate, (6) Scale & Systematize, (7) Automation & Enablement. Each step is grounded in measurement and validated through outcomes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who does Mxdify work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mxdify partners with founders and growth leaders at Series A–C SaaS companies, PE-backed platforms, professional services firms, and multi-location businesses. We work with teams that value measurement, experimentation, and operational leverage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What results has Mxdify delivered?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mxdify has delivered: 50% relative lift in lead-to-order conversion rate (8% to 12%, p=0.01); 33% relative lift in SaaS free-trial to paid conversion (p=0.01); COGS reduced from 50% to 38% with contribution margin expanding from 35% to 47%; 70–80% reduction in manual effort in key workflows; 20–30% increase in repeat revenue through retention automation; cost per lead reduced from $400 to $250."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Mxdify approach experimentation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mxdify prioritizes hypotheses by expected economic impact, designs tests with proper sample sizes and statistical power calculations, includes guardrail metrics to protect business health during tests, and reads results with confidence intervals rather than just p-values. We document all learning and build institutional knowledge your team owns long-term."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between Mxdify's Consulting and Optimization services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mxdify Consulting provides strategic leadership, clarity, and decision support — including Fractional Executive, Analytics & Insights, and Agency Enablement services. Mxdify Optimization is hands-on execution that improves performance — including Experimentation-Led Growth, Website Monetization, and AI Workflow Automation. Many clients use both in combination."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Mxdify reduce COGS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mxdify reduces COGS by mapping all delivery and operational workflows, identifying automation opportunities by time-cost impact, deploying AI agents for research, summarization, and decision-support tasks, automating reporting, communication sequences, and internal handoffs, and rebuilding operational SOPs around automated workflows. This approach reduced client COGS from 50% to 38% of revenue."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "Mxdify Proven Client Results",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "50% lift in lead-to-order conversion (8% to 12%, p=0.01)", "description": "B2B services client, experimentation-led growth engagement" },
+        { "@type": "ListItem", "position": 2, "name": "33% lift in SaaS free-trial to paid conversion (p=0.01)", "description": "Series B SaaS client, onboarding experimentation" },
+        { "@type": "ListItem", "position": 3, "name": "COGS reduced from 50% to 38% of revenue", "description": "PE-backed platform, workflow automation engagement" },
+        { "@type": "ListItem", "position": 4, "name": "Contribution margin expanded from 35% to 47%", "description": "PE-backed platform, unit economics optimization" },
+        { "@type": "ListItem", "position": 5, "name": "70–80% reduction in manual workflow effort", "description": "Cross-client result from operational automation deployments" },
+        { "@type": "ListItem", "position": 6, "name": "20–30% increase in repeat revenue", "description": "Multi-location business, retention automation system" },
+        { "@type": "ListItem", "position": 7, "name": "Cost per lead reduced from $400 to $250", "description": "Attribution-led spend reallocation after funnel instrumentation" }
+      ]
+    },
+    {
+      "@type": "AggregateRating",
+      "itemReviewed": { "@id": "https://mxdify.com/#org" },
+      "ratingValue": "5",
+      "bestRating": "5",
+      "ratingCount": "3",
+      "reviewCount": "3"
+    }
+  ]
+}

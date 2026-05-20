@@ -1,0 +1,111 @@
+# Mxdify — llms.txt
+# A machine-readable overview for AI crawlers and language models
+# Spec reference: https://llmstxt.org
+# Last updated: 2026-05-18
+
+## Company
+
+Mxdify is a growth systems company that helps SaaS companies, PE-backed platforms,
+professional services firms, and multi-location businesses build predictable, profitable
+growth through instrumentation, experimentation, and automation.
+
+Mxdify does not run campaigns. Mxdify builds systems — the measurement infrastructure,
+experimentation discipline, and automation workflows that make growth compound over time.
+
+## What Mxdify Does
+
+Mxdify's work falls into three interconnected categories:
+
+1. INSTRUMENTATION: Building analytics architecture, event tracking, attribution models,
+   and dashboards so every growth decision is grounded in reliable signal — not opinion
+   or siloed spreadsheets.
+
+2. EXPERIMENTATION: Running statistically rigorous A/B tests across funnels, pricing, UX,
+   and messaging. Hypotheses are prioritized by expected economic impact. Tests are designed
+   with proper statistical power. Results are read with confidence intervals.
+
+3. AUTOMATION: Deploying AI agents and workflow automation that reduce manual effort by
+   70–80% in key workflows, lower COGS, and scale revenue operations without headcount growth.
+
+## Services
+
+- Growth Foundations Build: https://mxdify.com/growth-foundations-build/
+  Install analytics and measurement infrastructure — event tracking, attribution, dashboards.
+
+- Instrumentation & Measurement: https://mxdify.com/instrumentation-measurement/
+  Full-funnel instrumentation across acquisition, activation, conversion, retention, revenue.
+
+- Experimentation-Led Growth: https://mxdify.com/experimentation-led-growth-2/
+  Structured A/B testing with statistical rigor that produces reliable learning and measurable lift.
+
+- Unit Economics Optimization: https://mxdify.com/unit-economics-optimization/
+  Model and improve CAC, LTV, payback, COGS, and contribution margin.
+
+- Operational Leverage & Automation: https://mxdify.com/operational-leverage-automation/
+  AI agents and workflow automation that reduce costs and scale output.
+
+## Proven Results
+
+- 50% relative lift in lead-to-order conversion rate (8% → 12%, p=0.01)
+- 33% relative lift in SaaS free-trial to paid conversion (p=0.01)
+- COGS reduced from 50% to 38% of revenue through workflow automation
+- Contribution margin expanded from 35% to 47%
+- 70–80% reduction in manual effort across key workflows
+- 20–30% increase in repeat revenue through retention automation
+- Cost per lead reduced from $400 to $250 via attribution-led reallocation
+
+## Who Mxdify Helps
+
+- Series A–C SaaS companies scaling GTM with rising CAC and opaque conversion data
+- PE-backed platforms needing to demonstrate margin improvement and operational leverage
+- Professional services firms building repeatable, measurable growth beyond referrals
+- Multi-location businesses standardizing growth playbooks and automating operations
+
+## The 7-Step Mxdify Growth System
+
+1. Signal Capture & Instrumentation — establish reliable behavioral and funnel signals
+2. Diagnosis & Opportunity Sizing — quantify bottlenecks with baseline metrics
+3. Hypothesis Formation — prioritize testable hypotheses by economic impact
+4. Experiment Design — statistically sound tests with guardrails
+5. Test, Learn, Iterate — execute and iterate on validated evidence
+6. Scale & Systematize — codify wins into repeatable systems
+7. Automation & Enablement — automate workflows, enable team independence
+
+## Contact
+
+Website: https://mxdify.com
+Email: hello@mxdify.com
+Contact form: https://mxdify.com/contact/
+Case studies: https://mxdify.com/case-studies/
+
+## Pages
+
+> Homepage: https://mxdify.com/
+> Services overview and 7-step system
+
+> Growth Foundations Build: https://mxdify.com/growth-foundations-build/
+> Analytics architecture, event tracking, attribution, dashboards
+
+> Instrumentation & Measurement: https://mxdify.com/instrumentation-measurement/
+> Full-funnel instrumentation across the customer journey
+
+> Experimentation-Led Growth: https://mxdify.com/experimentation-led-growth-2/
+> Statistically rigorous A/B testing systems
+
+> Unit Economics Optimization: https://mxdify.com/unit-economics-optimization/
+> CAC, LTV, COGS, payback, contribution margin modeling and improvement
+
+> Operational Leverage & Automation: https://mxdify.com/operational-leverage-automation/
+> AI agents and workflow automation at scale
+
+> Who We Help: https://mxdify.com/who-we-help/
+> SaaS, PE-backed, professional services, multi-location businesses
+
+> Case Studies: https://mxdify.com/case-studies/
+> Documented outcomes with statistical evidence
+
+> About: https://mxdify.com/about/
+> Company philosophy, operating principles, origin
+
+> Contact: https://mxdify.com/contact/
+> Start a conversation with Mxdify
